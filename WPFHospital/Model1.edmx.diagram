@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="7a809b1094cb49ef9d55f32de8e2bb36" Name="Diagram1">
+        <EntityTypeShape EntityType="HospitalBDModel.Departments" Width="1.5" PointX="0.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="HospitalBDModel.Doctors" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="HospitalBDModel.DoctorsOperations" Width="1.5" PointX="5.25" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="HospitalBDModel.Medical_history" Width="1.5" PointX="5.25" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="HospitalBDModel.Operations" Width="1.5" PointX="3" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="HospitalBDModel.Patients" Width="1.5" PointX="0.75" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="HospitalBDModel.Treatment_sheet" Width="1.5" PointX="7.5" PointY="7.125" IsExpanded="true" />
+        <AssociationConnector Association="HospitalBDModel.fk_doctor_department" ManuallyRouted="false" />
+        <AssociationConnector Association="HospitalBDModel.fk_doctorsops_doctor" ManuallyRouted="false" />
+        <AssociationConnector Association="HospitalBDModel.fk_history_doctor" ManuallyRouted="false" />
+        <AssociationConnector Association="HospitalBDModel.fk_doctorsops_operation" ManuallyRouted="false" />
+        <AssociationConnector Association="HospitalBDModel.fk_history_operation" ManuallyRouted="false" />
+        <AssociationConnector Association="HospitalBDModel.fk_history_patient" ManuallyRouted="false" />
+        <AssociationConnector Association="HospitalBDModel.fk_treatment_history" ManuallyRouted="false" />
+        <AssociationConnector Association="HospitalBDModel.fk_operation_patient" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="HospitalBDModel.sysdiagrams" Width="1.5" PointX="5.375" PointY="0.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
